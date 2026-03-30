@@ -27,7 +27,7 @@ const projects = [
   },
   {
     title: "Movie App",
-    desc: "A movie application built with React, styled with Bootstrap and CSS. Features a component-based architecture, responsive navbar, search functionality, and a user watchlist.",
+    desc: "A movie application built with React, styled with Taılwind and CSS. Features a component-based architecture, responsive navbar, search functionality, and a user watchlist.",
     link: "https://karammovieapp.netlify.app/",
   },
 ];
